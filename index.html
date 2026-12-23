@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CivicLens — Visakhapatnam city governance dashboard prototype">
+  <title>CivicLens | Visakhapatnam Governance Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="CivicLens home">
+        <span class="brand-mark">C<span>✦</span></span>
+        <span><strong>CivicLens</strong><small>VISAKHAPATNAM</small></span>
+      </a>
+      <div class="side-label">OVERVIEW</div>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#dashboard"><span class="nav-icon">▦</span> Dashboard</a>
+        <a class="nav-link" href="#city-map"><span class="nav-icon">⌖</span> City map</a>
+      </nav>
+      <div class="side-label">OPEN DATA</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#data-explorer"><span class="nav-icon">▤</span> Data explorer</a>
+        <a class="nav-link" href="#data-quality"><span class="nav-icon">◈</span> Data quality</a>
+      </nav>
+      <div class="side-label">DEVELOPMENT</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#project-tracker"><span class="nav-icon">⌁</span> Project tracker</a>
+        <a class="nav-link" href="#budget-analytics"><span class="nav-icon">₹</span> Budget analytics</a>
+      </nav>
+      <div class="side-label">INTELLIGENCE</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#assistant"><span class="nav-icon">✧</span> AI governance assistant</a>
+        <a class="nav-link" href="#reports"><span class="nav-icon">▧</span> Reports & downloads</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sample-note"><span class="pulse"></span><div><strong>Sample data mode</strong><small>Hackathon prototype</small></div></div>
+        <div class="profile"><div class="avatar">V</div><div><strong>Vizag Civic Desk</strong><small>Public dashboard</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Visakhapatnam <span>/</span> <strong id="currentPage">Dashboard</strong></div>
+        <div class="top-actions">
+          <span class="live-pill"><i></i> Prototype preview</span>
+          <button class="icon-button" id="languageBtn" title="Switch language">తెలుగు</button>
+          <button class="user-button"><span class="avatar small">V</span><span>Guest user</span>⌄</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="hero" id="dashboard">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> OPEN DATA · VISAKHAPATNAM</div>
+            <h1>City governance <span>dashboard</span></h1>
+            <p>A single view of Visakhapatnam's published municipal data, infrastructure pipeline and development spending.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#city-map">Explore the map <span>↗</span></a>
+              <a class="btn btn-light" href="#data-explorer">Browse datasets <span>→</span></a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="sun"></div><div class="art-building b1"></div><div class="art-building b2"></div><div class="art-building b3"></div><div class="art-building b4"></div><div class="art-wave"></div>
+            <span class="art-tag">SMART VIZAG <b>·</b> 2026</span>
+          </div>
+        </section>
+
+        <div class="notice"><span>ⓘ</span><div><strong>Hackathon prototype.</strong> Catalogue records and dashboard figures are illustrative; no figure is presented as audited government data.</div><button id="dismissNotice" aria-label="Dismiss notice">×</button></div>
+
+        <section class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Datasets catalogued</span><span class="stat-icon blue">▤</span></div><div class="stat-value">18</div><div class="stat-foot"><span class="tiny-dot blue-dot"></span> Across 9 governance themes</div></article>
+          <article class="stat-card"><div class="stat-top"><span>Infrastructure projects</span><span class="stat-icon purple">⌁</span></div><div class="stat-value">12</div><div class="stat-foot"><span class="tiny-dot purple-dot"></span> Tracked in 8 GVMC zones</div></article>
+          <article class="stat-card"><div class="stat-top"><span>Development budget <small>FY 25–26</small></span><span class="stat-icon green">₹</span></div><div class="stat-value">₹4,860 <em>Cr</em></div><div class="stat-foot"><span class="tiny-dot green-dot"></span> ₹3,646 Cr reported spent</div></article>
+          <article class="stat-card"><div class="stat-top"><span>Outdated datasets</span><span class="stat-icon orange">◷</span></div><div class="stat-value">6</div><div class="stat-foot"><span class="tiny-dot orange-dot"></span> Not refreshed in 12+ months</div></article>
+          <article class="stat-card"><div class="stat-top"><span>Incomplete datasets</span><span class="stat-icon red">!</span></div><div class="stat-value">7</div><div class="stat-foot"><span class="tiny-dot red-dot"></span> Records with missing fields</div></article>
+          <article class="stat-card"><div class="stat-top"><span>Zones covered</span><span class="stat-icon teal">⌖</span></div><div class="stat-value">8</div><div class="stat-foot"><span class="tiny-dot teal-dot"></span> Gajuwaka to Bheemunipatnam</div></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel budget-panel" id="budget-analytics">
+            <div class="panel-heading"><div><span class="section-kicker">PUBLIC FINANCE</span><h2>Budget allocation by sector</h2><p>Illustrative allocation, FY 2025–26 · ₹ crore</p></div><button class="more-button" aria-label="More options">•••</button></div>
+            <div class="budget-content"><div class="donut-wrap"><div class="donut"><div class="donut-center"><strong>4,860</strong><small>₹ crore</small></div></div></div>
+              <div class="legend" id="budgetLegend">
+                <div><i style="--c:#5278e8"></i><span>Roads & transport</span><b>1,420</b></div>
+                <div><i style="--c:#20a889"></i><span>Water & sanitation</span><b>980</b></div>
+                <div><i style="--c:#9b7be8"></i><span>Urban planning</span><b>760</b></div>
+                <div><i style="--c:#e9a34c"></i><span>Public health</span><b>620</b></div>
+                <div><i style="--c:#e2768d"></i><span>Other sectors</span><b>1,080</b></div>
+              </div>
+            </div>
+          </article>
+          <article class="panel themes-panel">
+            <div class="panel-heading"><div><span class="section-kicker">OPEN DATA</span><h2>Datasets by theme</h2><p>Catalogue coverage by theme</p></div><a class="text-link" href="#data-explorer">View all →</a></div>
+            <div class="theme-total"><strong>18</strong><span>datasets</span></div>
+            <div class="theme-bars">
+              <div class="theme-row"><span>Roads & Transport</span><b>3</b><i><em style="width:100%"></em></i></div>
+              <div class="theme-row"><span>Budget & Finance</span><b>3</b><i><em style="width:100%"></em></i></div>
+              <div class="theme-row"><span>Public Health</span><b>2</b><i><em style="width:67%"></em></i></div>
+              <div class="theme-row"><span>Water & Sanitation</span><b>2</b><i><em style="width:67%"></em></i></div>
+              <div class="theme-row"><span>Urban Planning</span><b>2</b><i><em style="width:67%"></em></i></div>
+              <div class="theme-row"><span>Waste Management</span><b>2</b><i><em style="width:67%"></em></i></div>
+              <div class="theme-row"><span>Energy & Environment</span><b>2</b><i><em style="width:67%"></em></i></div>
+              <div class="theme-row"><span>Education</span><b>1</b><i><em style="width:34%"></em></i></div>
+              <div class="theme-row"><span>Demographics</span><b>1</b><i><em style="width:34%"></em></i></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid second-grid">
+          <article class="panel revisions-panel">
+            <div class="panel-heading"><div><span class="section-kicker">DATA ACTIVITY</span><h2>Catalogue updates through the year</h2><p>Recorded revisions per month, last 12 months</p></div><span class="select-chip">Last 12 months⌄</span></div>
+            <div class="chart-area"><div class="y-labels"><span>8</span><span>6</span><span>4</span><span>2</span><span>0</span></div><div class="chart-main"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div><div class="bar-chart" id="revisionChart"><div style="--h:28%"><b>Jan</b></div><div style="--h:44%"><b>Feb</b></div><div style="--h:35%"><b>Mar</b></div><div style="--h:62%"><b>Apr</b></div><div style="--h:48%"><b>May</b></div><div style="--h:75%"><b>Jun</b></div><div style="--h:55%"><b>Jul</b></div><div style="--h:86%"><b>Aug</b></div><div style="--h:66%"><b>Sep</b></div><div style="--h:72%"><b>Oct</b></div><div style="--h:92%"><b>Nov</b></div><div style="--h:60%"><b>Dec</b></div></div></div></div>
+          </article>
+          <article class="panel progress-panel" id="project-tracker">
+            <div class="panel-heading"><div><span class="section-kicker">DEVELOPMENT</span><h2>Infrastructure progress</h2><p>Mean completion by sector</p></div><a class="text-link" href="#project-tracker">Tracker →</a></div>
+            <div class="progress-list">
+              <div><span>Parks & Recreation</span><b>90%</b><i><em style="width:90%;--bar:#20a889"></em></i></div>
+              <div><span>Waste Management</span><b>71%</b><i><em style="width:71%;--bar:#5278e8"></em></i></div>
+              <div><span>Education</span><b>63%</b><i><em style="width:63%;--bar:#5278e8"></em></i></div>
+              <div><span>Roads & Transport</span><b>63%</b><i><em style="width:63%;--bar:#5278e8"></em></i></div>
+              <div><span>Public Health</span><b>55%</b><i><em style="width:55%;--bar:#e9a34c"></em></i></div>
+              <div><span>Drainage</span><b>39%</b><i><em style="width:39%;--bar:#e9a34c"></em></i></div>
+              <div><span>Water Supply</span><b>32%</b><i><em style="width:32%;--bar:#e2768d"></em></i></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="panel updates-panel">
+          <div class="panel-heading"><div><span class="section-kicker">LATEST ACTIVITY</span><h2>Recent data updates</h2><p>Latest catalogue revisions</p></div><a class="text-link" href="#data-explorer">Catalogue →</a></div>
+          <div class="updates-list" id="updatesList">
+            <div class="update-item"><span class="file-icon blue">▤</span><div><strong>GVMC road works register</strong><small>GVMC Engineering wing · updated 28 Nov 2026</small></div><span class="status fresh">Fresh</span><button class="row-arrow" aria-label="Open dataset">↗</button></div>
+            <div class="update-item"><span class="file-icon purple">▤</span><div><strong>Government hospital bed availability</strong><small>Health, Medical & Family Welfare · updated 16 Nov 2026</small></div><span class="status fresh">Fresh</span><button class="row-arrow" aria-label="Open dataset">↗</button></div>
+            <div class="update-item"><span class="file-icon green">▤</span><div><strong>GVMC budget allocations by sector</strong><small>GVMC Finance wing · updated 02 Nov 2026</small></div><span class="status fresh">Fresh</span><button class="row-arrow" aria-label="Open dataset">↗</button></div>
+            <div class="update-item"><span class="file-icon orange">▤</span><div><strong>Water supply distribution zones</strong><small>GVMC Water Works · updated 14 Oct 2026</small></div><span class="status fresh">Fresh</span><button class="row-arrow" aria-label="Open dataset">↗</button></div>
+            <div class="update-item"><span class="file-icon teal">▤</span><div><strong>Drinking water quality test results</strong><small>GVMC Water Works · updated 01 Oct 2026</small></div><span class="status fresh">Fresh</span><button class="row-arrow" aria-label="Open dataset">↗</button></div>
+          </div>
+        </section>
+
+        <section class="lower-grid">
+          <article class="panel map-panel" id="city-map">
+            <div class="panel-heading"><div><span class="section-kicker">GEOSPATIAL VIEW</span><h2>Visakhapatnam city map</h2><p>Illustrative GVMC zone overview</p></div><span class="map-chip">8 zones</span></div>
+            <div class="map-visual">
+              <div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div><div class="map-water"></div>
+              <span class="map-label label-one">BHEEMUNIPATNAM</span><span class="map-label label-two">VISAKHAPATNAM</span><span class="map-label label-three">GAJUWAKA</span>
+              <button class="map-pin pin-one" data-zone="Bheemunipatnam">●</button><button class="map-pin pin-two" data-zone="Madhurawada">●</button><button class="map-pin pin-three" data-zone="Waltair">●</button><button class="map-pin pin-four" data-zone="Gajuwaka">●</button>
+              <div class="map-tooltip" id="mapTooltip">Select a marker to view a zone</div>
+            </div>
+            <div class="map-footer"><span><i class="legend-dot"></i> GVMC zone markers</span><a href="#project-tracker">View zone projects →</a></div>
+          </article>
+          <article class="panel reference-panel">
+            <div class="panel-heading"><div><span class="section-kicker">CITY PROFILE</span><h2>City reference figures</h2><p>Orientation figures</p></div></div>
+            <div class="reference-list"><div><span>Municipal area</span><strong>≈545 km²</strong><small>GVMC jurisdiction</small></div><div><span>Population</span><strong>≈20 lakh</strong><small>2011 Census</small></div><div><span>GVMC zones</span><strong>8</strong><small>Administrative zones</small></div><div><span>Wards</span><strong>≈98</strong><small>Ward delimitation</small></div></div>
+            <p class="reference-foot">Reference figures are for orientation only. Confirm against official GVMC and Census releases before citing.</p>
+          </article>
+        </section>
+
+        <section class="panel explorer-panel" id="data-explorer">
+          <div class="panel-heading"><div><span class="section-kicker">OPEN DATA CATALOGUE</span><h2>Explore municipal datasets</h2><p>Search the sample catalogue by title or theme.</p></div><span class="catalogue-count">18 records</span></div>
+          <div class="explorer-tools"><input id="datasetSearch" type="search" placeholder="Search datasets..." aria-label="Search datasets"><select id="themeFilter" aria-label="Filter by theme"><option value="all">All themes</option><option>Roads & Transport</option><option>Budget & Finance</option><option>Public Health</option><option>Water & Sanitation</option><option>Urban Planning</option><option>Waste Management</option></select></div>
+          <div class="table-wrap"><table><thead><tr><th>DATASET</th><th>THEME</th><th>LAST UPDATED</th><th>DATA QUALITY</th></tr></thead><tbody id="datasetRows">
+            <tr><td><strong>GVMC road works register</strong><small>Engineering wing</small></td><td>Roads & Transport</td><td>28 Nov 2026</td><td><span class="status fresh">Fresh</span></td></tr>
+            <tr><td><strong>Traffic junction inventory</strong><small>Transport planning</small></td><td>Roads & Transport</td><td>12 Sep 2026</td><td><span class="status review">Needs review</span></td></tr>
+            <tr><td><strong>GVMC budget allocations by sector</strong><small>Finance wing</small></td><td>Budget & Finance</td><td>02 Nov 2026</td><td><span class="status fresh">Fresh</span></td></tr>
+            <tr><td><strong>Government hospital bed availability</strong><small>Health department</small></td><td>Public Health</td><td>16 Nov 2026</td><td><span class="status fresh">Fresh</span></td></tr>
+            <tr><td><strong>Water supply distribution zones</strong><small>Water Works</small></td><td>Water & Sanitation</td><td>14 Oct 2026</td><td><span class="status fresh">Fresh</span></td></tr>
+            <tr><td><strong>Solid waste collection schedule</strong><small>Sanitation wing</small></td><td>Waste Management</td><td>04 May 2025</td><td><span class="status stale">Outdated</span></td></tr>
+            <tr><td><strong>Ward-level land use overview</strong><small>Planning department</small></td><td>Urban Planning</td><td>18 Aug 2025</td><td><span class="status stale">Outdated</span></td></tr>
+          </tbody></table><div id="noResults" class="no-results" hidden>No matching datasets found.</div></div>
+        </section>
+
+        <section class="dashboard-grid extra-grid">
+          <article class="panel quality-panel" id="data-quality">
+            <div class="panel-heading"><div><span class="section-kicker">TRUST & TRANSPARENCY</span><h2>Data quality overview</h2><p>Sample catalogue health indicators</p></div></div>
+            <div class="quality-score"><div class="score-ring"><strong>72</strong><small>/100</small></div><div><strong>Moderate quality</strong><p>Several datasets need refresh or additional fields.</p></div></div>
+            <div class="quality-metrics"><div><span>Fresh records</span><b>5</b></div><div><span>Outdated records</span><b>6</b></div><div><span>Incomplete records</span><b>7</b></div></div>
+          </article>
+          <article class="panel assistant-panel" id="assistant">
+            <div class="panel-heading"><div><span class="section-kicker">CIVIC INTELLIGENCE</span><h2>AI governance assistant</h2><p>Ask questions about the sample dashboard data.</p></div><span class="ai-mark">✧</span></div>
+            <div class="chat-window" id="chatWindow"><div class="chat-message bot"><span>✧</span><p>Hello! I can help you explore the illustrative CivicLens data. Try asking about the budget, projects or dataset quality.</p></div></div>
+            <form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask about city data..." autocomplete="off"><button type="submit">Send ↗</button></form>
+            <div class="suggestions"><button data-question="How is the budget allocated?">Budget allocation</button><button data-question="Which sectors have low project progress?">Project progress</button><button data-question="Which datasets need attention?">Data quality</button></div>
+          </article>
+        </section>
+
+        <section class="panel reports-panel" id="reports">
+          <div class="panel-heading"><div><span class="section-kicker">TAKE THE DATA WITH YOU</span><h2>Reports & downloads</h2><p>Generate a simple summary of the prototype dashboard.</p></div></div>
+          <div class="report-row"><div class="report-icon">▧</div><div><strong>Visakhapatnam governance snapshot</strong><small>Dashboard metrics, sector progress and catalogue summary · CSV</small></div><button class="btn btn-primary" id="downloadReport">Download report ↓</button></div>
+        </section>
+
+        <footer><div><strong>CivicLens</strong> <span>· Built for evidence-based local governance</span></div><p>Compare areas, trace where public money is reported, and see which datasets need a refresh request.</p><small>Prototype data only · Not an official GVMC service</small></footer>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
